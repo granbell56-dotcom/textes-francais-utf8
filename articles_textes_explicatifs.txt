@@ -1,0 +1,143 @@
+ARTICLES ET TEXTES EXPLICATIFS — VOLUME 1
+Guide de rédaction, vulgarisation et documentation en français
+================================================================
+
+SOMMAIRE
+1. Qu'est-ce qu'un article explicatif ?
+2. Structure type d'un article
+3. Le ton et le registre de langue
+4. Citer ses sources
+5. Dix articles complets sur des sujets variés
+
+----------------------------------------------------------------
+1. QU'EST-CE QU'UN ARTICLE EXPLICATIF ?
+----------------------------------------------------------------
+Un article explicatif a pour but de faire comprendre un sujet au lecteur, qu'il soit débutant ou simplement curieux. Contrairement à l'article d'opinion, il ne cherche pas à convaincre mais à éclairer. Il répond à une question concrète : « Comment fonctionne... ? », « Pourquoi... ? », « Quelles sont les étapes de... ? ».
+
+Caractéristiques essentielles :
+- une problématique claire posée dès l'introduction ;
+- une progression logique du plus simple au plus complexe ;
+- des définitions des termes techniques ;
+- des exemples concrets et vérifiables ;
+- une conclusion qui ouvre ou résume.
+
+----------------------------------------------------------------
+2. STRUCTURE TYPE D'UN ARTICLE
+----------------------------------------------------------------
+Titre : précis, informatif, sans point d'exclamation tapageur.
+Chapeau (chapô) : 2 à 4 phrases qui résument l'essentiel.
+Introduction : présente le sujet, son intérêt et annonce le plan.
+Développement : parties numérotées, chacune avec une idée principale, des sous-parties, des exemples, éventuellement des encadrés.
+Conclusion : synthétise et propose une ouverture.
+Sources : bibliographie ou liens en fin d'article.
+
+----------------------------------------------------------------
+3. LE TON ET LE REGISTRE
+----------------------------------------------------------------
+Le registre soutenu convient aux essais et aux publications académiques. Le registre standard est celui de la presse et des sites éducatifs. Le registre familier, avec ses tournures orales, convient aux blogs personnels. Adapter le ton à son lectorat est la première règle d'une bonne rédaction.
+
+----------------------------------------------------------------
+4. CITER SES SOURCES
+----------------------------------------------------------------
+Toute information chiffrée, toute citation, toute donnée scientifique doit être attribuée : nom de l'auteur, titre de l'ouvrage, date, média. Cela garantit la crédibilité de l'article et respecte le droit d'auteur.
+
+================================================================
+ARTICLE 1 — POURQUOI DORMONS-NOUS ?
+================================================================
+Le sommeil occupe environ un tiers de notre vie. Longtemps considéré comme un simple état de repos, il est aujourd'hui reconnu comme un processus actif indispensable à la santé.
+
+Les fonctions du sommeil sont multiples. Pendant la nuit, le cerveau consolide la mémoire : les informations apprises dans la journée sont transférées de la mémoire à court terme vers la mémoire à long terme. Des études montrent qu'un étudiant qui dort après avoir révisé retient mieux qu'un étudiant privé de sommeil.
+
+Le sommeil participe aussi à l'élimination des déchets du cerveau. Un réseau de vaisseaux, appelé système glymphatique, se met en activité pendant le sommeil profond pour évacuer certaines protéines, dont le bêta-amyloïde impliqué dans la maladie d'Alzheimer.
+
+Enfin, la nuit règle de nombreuses hormones : la mélatonine favorise l'endormissement, la ghréline stimule l'appétit tandis que la leptine le freine. Un sommeil insuffisant déséquilibre ces mécanismes et favorise la prise de poids.
+
+Les spécialistes recommandent entre sept et neuf heures de sommeil pour un adulte. Pour favoriser un bon sommeil : exposition à la lumière naturelle le matin, limitation des écrans le soir, chambre fraîche (environ 18 degrés) et horaires réguliers.
+
+================================================================
+ARTICLE 2 — L'HISTOIRE DE LA BAGUETTE
+================================================================
+La baguette est devenue le symbole de la France dans le monde entier. Pourtant, son histoire est relativement récente.
+
+Au XIXe siècle, les boulangers parisiens vendaient de grosses miches de pain de un à deux kilos. Les ouvriers devaient les couper avec un couteau, ce qui entraînait de nombreux accidents. Les autorités interdirent donc aux ouvriers d'apporter des couteaux dans les rues.
+
+En 1920, une loi interdit le travail de nuit dans les boulangeries. Les boulangers ne pouvaient plus pétrir pendant la nuit pour livrer le matin. Ils développèrent alors une pâte à fermentation rapide, façonnée en forme longue et fine qui cuirait rapidement : la baguette était née.
+
+En 1993, le décret « pain » définit officiellement la baguette de tradition française : composée uniquement de farine de blé, d'eau, de sel et de levure. En 2022, l'UNESCO inscrit le savoir-faire de la baguette au patrimoine culturel immatériel de l'humanité. Les Français en consomment en moyenne une demi par jour et par personne.
+
+================================================================
+ARTICLE 3 — COMMENT FONCTIONNE L'ÉLECTION PRÉSIDENTIELLE EN FRANCE ?
+================================================================
+Le Président de la République française est élu au suffrage universel direct, au scrutin uninominal majoritaire à deux tours.
+
+Tout citoyen français âgé d'au moins 18 ans, inscrit sur les listes électorales et jouissant de ses droits civiques, peut voter. Le mandat est de cinq ans, renouvelable une seule fois de manière consécutive.
+
+Le premier tour a lieu un dimanche. Si un candidat obtient la majorité absolue des suffrages exprimés, il est élu dès le premier tour. Sinon, les deux candidats arrivés en tête sont qualifiés pour le second tour, organisé deux semaines plus tard. Celui qui recueille le plus de voix remporte l'élection.
+
+Le Conseil constitutionnel veille à la régularité de l'opération électorale et proclame officiellement les résultats.
+
+================================================================
+ARTICLE 4 — LIRE UN CONTRAT AVANT DE SIGNER
+================================================================
+Signer un contrat crée des obligations juridiques. Quelques réflexes simples permettent d'éviter les mauvaises surprises.
+
+Premièrement, lisez l'intégralité du document, y compris les conditions générales souvent rédigées en petits caractères. Deuxièmement, vérifiez que l'objet du contrat décrit précisément ce qui est vendu, loué ou fourni. Troisièmement, contrôlez le prix, les modalités de paiement, les pénalités de retard et les éventuelles révisions de prix. Quatrièmement, examinez la durée du contrat, les conditions de résiliation, le préavis et la tacite reconduction. Cinquièmement, identifiez les garanties et la répartition des responsabilités entre les parties.
+
+En cas de doute, faites relire le document par un professionnel : avocat, notaire ou association de consommateurs. Un contrat signé peut certes être contesté devant un tribunal en cas d'erreur ou de tromperie, mais la prévention reste la meilleure des protections.
+
+================================================================
+ARTICLE 5 — LES BIAIS COGNITIFS QUI NOUS TROMPENT
+================================================================
+Notre cerveau traite des millions d'informations chaque jour. Pour économiser de l'énergie, il utilise des raccourcis mentaux appelés biais cognitifs, qui peuvent nous induire en erreur.
+
+Le biais de confirmation nous pousse à rechercher surtout les informations qui confirment nos croyances existantes. L'ancrage fait qu'une première information chiffrée influence anormalement nos jugements ultérieurs. L'heuristique de disponibilité nous fait surestimer la probabilité des événements récents ou très médiatisés, comme les accidents d'avion. L'effet de simple exposition nous rend plus favorables à ce que nous connaissons déjà.
+
+Connaître ces mécanismes permet de prendre des décisions plus réfléchies : chercher activement les informations qui contredisent son opinion, se méfier des premières impressions chiffrées, et vérifier les faits avant de partager une information.
+
+================================================================
+ARTICLE 6 — COMMENT CULTIVER UN POTAGER EN VILLE
+================================================================
+Même sur un petit balcon, il est possible de cultiver des légumes. Commencez par observer l'ensoleillement : la plupart des légumes ont besoin d'au moins cinq heures de soleil par jour.
+
+Choisissez des bacs d'au moins vingt centimètres de profondeur, percés au fond pour l'évacuation de l'eau. Utilisez un mélange de terreau universel et de compost. Semez des variétés adaptées aux petits espaces : tomates cerises, radis, salades, herbes aromatiques comme le basilic et le persil.
+
+Arrosez régulièrement, de préférence le matin, en évitant de mouiller le feuillage. Un paillage de paille conserve l'humidité. Récoltez les salades jeunes pour stimuler la repousse. Avec un peu de patience, un balcon peut produire plusieurs kilos de légumes par saison.
+
+================================================================
+ARTICLE 7 — COMPRENDRE SA FACTURE D'ÉLECTRICITÉ
+================================================================
+La facture d'électricité se compose de plusieurs éléments. L'abonnement correspond à la puissance souscrite, exprimée en kilovoltampères (kVA), et se paie même sans consommation. La consommation est facturée au kilowattheure (kWh) : un appareil de 1000 watts utilisé pendant une heure consomme 1 kWh.
+
+Pour réduire sa facture, identifiez les appareils les plus gourmands avec un wattmètre. Éteignez complètement les appareils en veille, qui représentent environ 10 % de la consommation d'un foyer. Privilégiez les appareils récents, classés A sur l'étiquette énergie. Un chauffe-eau bien réglé (55 à 60 degrés) et une bonne isolation permettent des économies durables.
+
+================================================================
+ARTICLE 8 — LES GRANDES ÉTAPES DE L'HISTOIRE DE L'AVIATION
+================================================================
+Le rêve de voler habite l'humanité depuis l'Antiquité. Mais l'aviation naît véritablement le 17 décembre 1903, lorsque les frères Wright effectuent à Kitty Hawk, en Caroline du Nord, le premier vol motorisé et contrôlé d'un appareil plus lourd que l'air : douze secondes, 36 mètres.
+
+En 1909, Louis Blériot traverse la Manche en 37 minutes. Pendant la Première Guerre mondiale, l'avion passe du stade expérimental à l'arme de guerre. L'entre-deux-guerres voit naître les lignes commerciales : en 1919 est créée la compagnie Air France. En 1947, Chuck Yeager franchit le mur du son. En 1969, le Boeing 747 inaugure l'ère des gros porteurs, et le même année, l'homme marche sur la Lune. Aujourd'hui, plus de quatre milliards de passagers empruntent l'avion chaque année.
+
+================================================================
+ARTICLE 9 — POURQUOI LE CIEL EST-IL BLEU ?
+================================================================
+La lumière du soleil nous paraît blanche, mais elle est composée de toutes les couleurs de l'arc-en-ciel, chacune ayant une longueur d'onde différente. Lorsqu'elle traverse l'atmosphère, la lumière rencontre les molécules de gaz.
+
+Les molécules d'azote et d'oxygène diffusent la lumière dans toutes les directions, mais beaucoup plus efficacement les courtes longueurs d'onde, c'est-à-dire le bleu et le violet. Le ciel nous paraît bleu parce que nos yeux sont plus sensibles au bleu qu'au violet, et parce qu'une partie du violet est absorbée par la haute atmosphère.
+
+Au lever et au coucher du soleil, la lumière traverse une épaisseur d'atmosphère beaucoup plus grande : le bleu est entièrement diffusé, et seules les grandes longueurs d'onde, le rouge et l'orange, nous parviennent. D'où les couchers de soleil flamboyants.
+
+================================================================
+ARTICLE 10 — ORGANISER UN VOYAGE EN FAMILLE
+================================================================
+Un voyage réussi se prépare. Commencez par fixer un budget global incluant transport, hébergement, repas, activités et une marge pour les imprévus. Choisissez la destination en fonction des âges des enfants et de la saison.
+
+Réservez les transports et l'hébergement à l'avance, surtout en haute saison. Prévoyez des activités variées mais pas trop chargées : les enfants ont besoin de temps libre. Emportez une trousse de pharmacie, les documents d'identité, et des copies numériques de tous les papiers importants.
+
+Impliquez les enfants dans la préparation : laissez-les choisir une activité. Enfin, gardez de la flexibilité : un voyage trop planifié devient stressant. L'essentiel reste de partager des moments ensemble.
+
+----------------------------------------------------------------
+CONSEILS DE RÉDACTION POUR ALLER PLUS LOIN
+----------------------------------------------------------------
+Relisez toujours à voix haute : une phrase qui bute révèle un problème de rythme. Variez la longueur des phrases. Supprimez les adverbes inutiles. Un bon article explicatif se lit facilement et laisse le lecteur plus informé qu'avant.
+
+FIN DU VOLUME 1 — ARTICLES ET TEXTES EXPLICATIFS
