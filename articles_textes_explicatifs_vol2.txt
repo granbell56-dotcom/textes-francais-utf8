@@ -1,0 +1,152 @@
+ARTICLES ET TEXTES EXPLICATIFS — VOLUME 2 (édition élargie)
+Recueil approfondi de vulgarisation, documentation et pédagogie en français
+============================================================================
+
+SOMMAIRE GÉNÉRAL
+Partie A — Sciences et nature (10 articles)
+Partie B — Histoire et société (10 articles)
+Partie C — Pratique et quotidien (10 articles)
+Partie D — Langue, culture et idées (10 articles)
+
+================================================================
+PARTIE A — SCIENCES ET NATURE
+================================================================
+
+A1. POURQUOI LA MER EST-ELLE SALÉE ?
+L'eau des océans contient en moyenne 35 grammes de sel par litre. Ce sel provient de l'érosion des roches continentales : la pluie, légèrement acide, dissout les minéraux des roches et les entraîne par les fleuves jusqu'à la mer. Depuis des milliards d'années, ce processus accumule les sels dans les océans, tandis que l'eau s'évapore continuellement en laissant le sel derrière elle. La salinité varie selon les régions : la mer Morte atteint 340 grammes par litre, assez pour flotter sans effort, tandis que la mer Baltique, alimentée par de nombreux fleuves, est presque douce.
+
+A2. COMMENT FONCTIONNE LE GPS ?
+Le système GPS repose sur une constellation d'une trentaine de satellites orbitant à 20 000 kilomètres d'altitude. Chaque satellite embarque une horloge atomique d'une précision extrême et émet en permanence un signal indiquant sa position et l'heure exacte d'émission. Le récepteur de votre téléphone capte les signaux d'au moins quatre satellites, calcule le temps de trajet de chaque signal, et en déduit sa position par triangulation. La précision civile est d'environ cinq mètres ; les militaires disposent d'un signal plus précis. Sans correction, les horloges des satellites dériveraient et fausseraient la position de plusieurs kilomètres par jour.
+
+A3. QUE SE PASSE-T-IL LORS D'UN TREMBLEMENT DE TERRE ?
+La croûte terrestre est découpée en plaques tectoniques qui se déplacent de quelques centimètres par an. Lorsque les roches bloquées le long d'une faille cèdent brutalement, elles libèrent une énergie considérable sous forme d'ondes sismiques. L'épicentre est le point de surface situé à la verticale du foyer. L'échelle de Richter mesure l'énergie libérée : chaque degré supplémentaire correspond à une énergie multipliée par trente. Au-delà de magnitude 5, des dégâts apparaissent. Les régions les plus exposées se situent le long de la ceinture de feu du Pacifique et de la dorsale médio-atlantique.
+
+A4. POURQUOI LES FEUILLES CHANGENT-ELLES DE COULEUR EN AUTOMNE ?
+Les feuilles contiennent plusieurs pigments : la chlorophylle, verte, qui domine pendant la belle saison et permet la photosynthèse ; les caroténoïdes, jaunes et orangés ; et les anthocyanes, rouges et violets. En automne, la baisse de température et de luminosité provoque la dégradation de la chlorophylle, qui masque les autres pigments. Les caroténoïdes apparaissent alors, donnant les jaunes et oranges des bouleaux et des peupliers. Les anthocyanes, produites activement par certains arbres comme l'érable, donnent les rouges éclatants. Lorsque tous les pigments sont dégradés, il ne reste que les tannins bruns avant la chute des feuilles.
+
+A5. COMMENT LES PLANTES « BOIVENT-ELLES » ?
+Les racines absorbent l'eau du sol par osmose, à travers des poils absorbants. Cette eau remonte dans la tige par les vaisseaux du xylème, entraînée par la transpiration des feuilles : lorsque l'eau s'évapore par les stomates, elle crée une aspiration qui tire la colonne d'eau vers le haut, un peu comme une paille. Une grande partie de l'eau absorbée repart ainsi dans l'atmosphère ; une partie seulement sert à la photosynthèse. C'est pourquoi une plante assoiffée ferme ses stomates pour limiter les pertes.
+
+A6. QU'EST-CE QUE LE CHANGEMENT CLIMATIQUE ?
+Depuis le début de l'ère industrielle, la concentration de dioxyde de carbone dans l'atmosphère est passée d'environ 280 à plus de 420 parties par million, principalement à cause de la combustion des énergies fossiles. Le CO2, comme le méthane, est un gaz à effet de serre : il laisse passer la lumière du soleil mais retient la chaleur réémise par la Terre. La température moyenne mondiale a augmenté d'environ 1,1 degré depuis 1900. Les conséquences observées incluent la fonte des glaciers, la montée du niveau des mers, et une fréquence accrue d'événements extrêmes. Les scientifiques du GIEC estiment qu'il faut limiter le réchauffement à 1,5 degré pour éviter les impacts les plus graves.
+
+A7. COMMENT FONCTIONNE UN VACCIN ?
+Un vaccin expose le système immunitaire à un agent inoffensif : un virus ou une bactérie inactivés, une protéine du pathogène, ou un acide nucléique (ARN messager) donnant l'instruction de fabriquer cette protéine. L'organisme produit alors des anticorps et des cellules mémoire sans subir la maladie. Lors d'une infection réelle ultérieure, le système immunitaire reconnaît immédiatement l'ennemi et réagit en quelques heures au lieu de plusieurs jours. C'est ainsi qu'ont été éradiquées la variole et que la poliomyélite a quasiment disparu.
+
+A8. POURQUOI LE CIEL DE LA NUIT EST-IL NOIR ? (PARADOXE D'OLBERS)
+Si l'univers était infini, statique et rempli d'étoiles, chaque direction du ciel devrait aboutir à une étoile, et le ciel nocturne devrait être lumineux. Ce paradoxe, formulé au XIXe siècle, trouve sa réponse dans la théorie du Big Bang : l'univers a un âge fini (13,8 milliards d'années), donc la lumière des étoiles les plus lointaines ne nous est pas encore parvenue ; de plus, l'expansion de l'univers étire la lumière des galaxies lointaines vers l'infrarouge, invisible à nos yeux.
+
+A9. COMMENT SE FORME UN ARC-EN-CIEL ?
+La lumière blanche du soleil pénètre dans une goutte de pluie, se réfracte (change de direction), se réfléchit à l'intérieur de la goutte, puis ressort en se réfractant à nouveau. Lors de ces passages, la lumière est décomposée en ses couleurs, le rouge étant le moins dévié et le violet le plus. Un arc-en-ciel secondaire, plus pâle, résulte d'une double réflexion interne. L'arc n'est pas un objet situé à un endroit précis : chaque observateur voit son propre arc, formé par les gouttes situées à un angle précis de 42 degrés par rapport à la direction du soleil opposé.
+
+A10. QUE SONT LES TROUS NOIRS ?
+Un trou noir est une région de l'espace où la gravité est si intense que rien, pas même la lumière, ne peut s'en échapper. Il se forme lorsqu'une étoile massive s'effondre sur elle-même en fin de vie. Le bord du trou noir, appelé horizon des événements, marque la limite au-delà de laquelle aucun retour n'est possible. Au centre se trouverait une singularité, point de densité infinie où les lois connues de la physique cessent de s'appliquer. En 2019, la première image de l'ombre d'un trou noir a été obtenue grâce au télescope Event Horizon.
+
+================================================================
+PARTIE B — HISTOIRE ET SOCIÉTÉ
+================================================================
+
+B1. LA RÉVOLUTION FRANÇAISE EN DIX DATES
+1789 : prise de la Bastille le 14 juillet, abolition des privilèges le 4 août, Déclaration des droits de l'homme le 26 août. 1791 : première Constitution. 1792 : proclamation de la République le 21 septembre, début de la Terreur en 1793 avec l'exécution de Louis XVI le 21 janvier. 1794 : chute de Robespierre le 9 thermidor. 1799 : coup d'État du 18 brumaire de Bonaparte, fin du Directoire. Cet épisode de dix ans a transformé la France monarchique en république et diffusé dans le monde les idéaux de liberté, d'égalité et de fraternité.
+
+B2. COMMENT FONCTIONNE L'UNION EUROPÉENNE ?
+Née du traité de Rome en 1957 avec six pays, l'Union européenne compte aujourd'hui 27 États membres. Ses institutions principales sont la Commission européenne (qui propose les lois), le Parlement européen (élu au suffrage universel, il vote les lois avec le Conseil), et le Conseil de l'Union européenne (les ministres des États). Le marché unique garantit la libre circulation des personnes, des marchandises, des services et des capitaux. Depuis 1999, dix-neuf pays partagent la monnaie unique, l'euro, gérée par la Banque centrale européenne.
+
+B3. QU'EST-CE QUE LA DÉMOCRATIE ?
+La démocratie est un système politique où le pouvoir appartient au peuple, qui l'exerce directement ou par des représentants élus. Ses principes fondamentaux sont la séparation des pouvoirs (législatif, exécutif, judiciaire), la liberté d'expression, l'égalité devant la loi, et des élections libres et régulières. Selon l'économiste et philosophe, une démocratie ne se résume pas au vote : elle suppose aussi un État de droit, une presse libre et une société civile active.
+
+B4. L'ÉCOLE EN FRANCE : GRANDES LIGNES
+L'instruction est obligatoire de 3 à 16 ans. L'école maternelle accueille les enfants de 3 à 6 ans. L'école élémentaire (6-11 ans) comprend le cours préparatoire, le cours élémentaire et le cours moyen. Le collège (11-15 ans) se termine par le diplôme national du brevet. Le lycée (15-18 ans) prépare au baccalauréat, examen qui ouvre l'accès à l'enseignement supérieur. L'enseignement public est gratuit et laïque.
+
+B5. LES GRANDES MIGRATIONS DANS L'HISTOIRE
+Les êtres humains ont toujours migré. Au XIXe siècle et au début du XXe, des dizaines de millions d'Européens ont quitté le continent pour les Amériques, fuyant la pauvreté ou les persécutions. Après 1945, l'Europe occidentale a accueilli des travailleurs venus du Maghreb, de Turquie, du Portugal et d'Italie pour reconstruire son économie. Depuis les années 1990, les migrations se sont mondialisées. Aujourd'hui, environ 280 millions de personnes vivent hors de leur pays de naissance, soit 3,6 % de la population mondiale.
+
+B6. QU'EST-CE QU'UNE CONSTITUTION ?
+Une constitution est la loi fondamentale d'un État. Elle définit l'organisation des pouvoirs, les droits et libertés des citoyens, et les règles de révision. En France, la Constitution de la Ve République date de 1958. Elle a été révisée à plusieurs reprises, notamment en 2008 pour limiter le nombre de mandats présidentiels à deux consécutifs. Toute loi ordinaire doit lui être conforme ; le Conseil constitutionnel en contrôle la conformité.
+
+B7. LA SECONDE GUERRE MONDIALE EN BREF
+Déclenchée le 1er septembre 1939 par l'invasion de la Pologne, la Seconde Guerre mondiale oppose les puissances de l'Axe (Allemagne, Italie, Japon) aux Alliés. En juin 1940, la France est vaincue et occupée. Le général de Gaulle lance depuis Londres l'appel du 18 juin et incarne la Résistance. La Libération intervient en août 1944. Le conflit fait plus de 60 millions de morts, dont la Shoah, génocide de six millions de Juifs. Il s'achève en 1945 par la capitulation allemande (8 mai) et japonaise (2 septembre), et fonde l'ONU pour préserver la paix.
+
+B8. COMMENT FONCTIONNE LA SÉCURITÉ SOCIALE EN FRANCE ?
+Créée en 1945, la Sécurité sociale repose sur le principe de solidarité : les cotisations des actifs financent les prestations versées aux malades, retraités, familles et chômeurs. Elle couvre l'assurance maladie, les retraites, les allocations familiales et l'assurance chômage (gérée avec les partenaires sociaux). La branche maladie rembourse une partie des soins ; le « ticket modérateur » reste à la charge de l'assuré, souvent couvert par une complémentaire santé. Le système est souvent cité comme l'un des plus protecteurs au monde, mais fait face à des déficits récurrents.
+
+B9. LES DROITS DE L'HOMME : UNE HISTOIRE
+La Déclaration des droits de l'homme et du citoyen de 1789 proclame que « les hommes naissent et demeurent libres et égaux en droits ». Après la Seconde Guerre mondiale, la Déclaration universelle des droits de l'homme est adoptée par l'ONU en 1948. En 1950, la Convention européenne des droits de l'homme institue une Cour européenne des droits de l'homme à Strasbourg, dont les arrêts s'imposent aux États membres. Ces textes couvrent les libertés civiles et politiques, mais aussi, progressivement, les droits économiques et sociaux.
+
+B10. POURQUOI PARLE-T-ON DE « CRISE DES MIGRANTS » EN EUROPE ?
+Depuis 2015, l'Europe fait face à des arrivées importantes de personnes fuyant les conflits (Syrie, Afghanistan, Ukraine depuis 2022) ou la pauvreté. Le droit d'asile, garanti par la Convention de Genève de 1951, oblige les États à examiner chaque demande. Les débats portent sur la répartition des demandeurs entre pays (règlement de Dublin), la surveillance des frontières extérieures, et les accords avec des pays tiers. Ces questions divisent profondément les sociétés européennes entre solidarité et contrôle des frontières.
+
+================================================================
+PARTIE C — PRATIQUE ET QUOTIDIEN
+================================================================
+
+C1. COMMENT FAIRE UN BUDGET MENSUEL ?
+Listez d'abord toutes vos ressources (salaire, aides). Ensuite, classez vos dépenses en trois catégories : fixes (loyer, abonnements, assurances), nécessaires (alimentation, transport, santé) et variables (loisirs, habillement). Comparez le total à vos revenus. Règle simple : consacrez au maximum 50 % aux besoins, 30 % aux envies, et épargnez 20 %. Une appli de suivi ou un simple tableur suffit. Relisez le budget chaque mois et ajustez.
+
+C2. COMMENT ENTRETENIR SON VÉLO ?
+Vérifiez chaque semaine la pression des pneus (indiquée sur le flanc). Nettoyez et lubrifiez la chaîne toutes les deux semaines avec une huile spéciale vélo. Contrôlez l'usure des patins de frein et des pneus. Serrez les écrous si nécessaire. Une révision complète chez un vélociste une fois par an prévient la plupart des pannes. Un vélo bien entretenu dure des décennies.
+
+C3. COMMENT CUISINER DES PÂTES AL DENTE PARFAITES ?
+Portez une grande casserole d'eau à ébullition, salez généreusement (l'eau doit avoir le goût de la mer). Versez les pâtes, remuez immédiatement pour éviter qu'elles ne collent. Respectez le temps indiqué moins une minute. Égouttez en réservant une louche d'eau de cuisson. Terminez la cuisson des pâtes dans la sauce avec un peu d'eau de cuisson : l'amidon liera la sauce. Servez aussitôt.
+
+C4. COMMENT PRÉPARER UN ENTRETIEN PROFESSIONNEL ?
+Renseignez-vous sur l'entreprise (site, actualités, produits). Préparez des exemples concrets illustrant vos compétences. Anticipez les questions classiques : « Parlez-moi de vous », « Pourquoi nous ? », « Où vous voyez-vous dans cinq ans ? ». Préparez aussi vos propres questions. Habillez-vous sobrement, arrivez dix minutes en avance, éteignez votre téléphone, serrez la main fermement et regardez votre interlocuteur dans les yeux.
+
+C5. COMMENT APPRENDRE UNE LANGUE EFFICACEMENT ?
+La régularité prime sur l'intensité : quinze minutes par jour valent mieux que trois heures une fois par semaine. Variez les supports : podcasts, séries en version originale, lecture graduée, applications. Parlez dès le premier jour, même maladroitement. Notez les expressions entières plutôt que des mots isolés. Relisez à voix haute ce que vous avez appris. L'immersion, même virtuelle, accélère considérablement la progression.
+
+C6. COMMENT ORGANISER UN DÉMÉNAGEMENT SEREIN ?
+Prévoyez un à deux mois à l'avance. Faites le tri : donnez, vendez, jetez ce qui ne sert plus. Rassemblez les cartons solides, le papier bulle, les marqueurs. Étiquetez chaque carton avec son contenu et sa pièce de destination. Prévenez la poste, la banque, les abonnements. Le jour J, gardez avec vous les papiers importants, les médicaments et une valise avec le strict nécessaire pour la première nuit.
+
+C7. COMMENT PRENDRE SOIN DE SA SANTÉ MENTALE ?
+Le sommeil, l'activité physique régulière et les contacts sociaux sont les trois piliers. Limitez les écrans le soir et pratiquez une activité qui vous absorbe complètement. Apprenez à dire non et à déléguer. Si le stress, l'anxiété ou la tristesse persistent plus de deux semaines, consultez un médecin ou un psychologue : demander de l'aide est un signe de force. En France, le 3114 est le numéro national de prévention du suicide, gratuit et disponible 24 h/24.
+
+C8. COMMENT RÉDIGER UN COURRIEL PROFESSIONNEL ?
+Objet précis, formule d'appel adaptée (Madame, Monsieur, Bonjour Madame X), un paragraphe par idée, formule de politesse, signature complète avec coordonnées. Relisez avant d'envoyer : fautes et pièces jointes oubliées sont les deux erreurs les plus fréquentes. Pour une demande importante, un appel téléphonique en complément du mail est souvent apprécié.
+
+C9. COMMENT FAIRE DES ÉCONOMIES D'ÉNERGIE CHEZ SOI ?
+Baissez le chauffage d'un degré (19 degrés le jour, 16 la nuit) : chaque degré économise environ 7 % sur la facture. Isolez les fenêtres avec des joints, fermez les volets la nuit. Privilégiez les ampoules LED. Ne laissez pas les appareils en veille. Préférez la douche au bain. Un programmateur de chauffage adapte la température à votre rythme de vie.
+
+C10. COMMENT LIRE LES ÉTIQUETTES ALIMENTAIRES ?
+La liste des ingrédients est classée par ordre décroissant de quantité : le premier ingrédient est le plus présent. Méfiez-vous des sucres cachés (sirop de glucose, dextrose, maltose...). Le Nutri-Score (A à E) aide à comparer rapidement des produits de la même catégorie. Vérifiez la date de durabilité minimale (DDM) et les conditions de conservation. « Sans sucres ajoutés » ne signifie pas « sans sucre ».
+
+================================================================
+PARTIE D — LANGUE, CULTURE ET IDÉES
+================================================================
+
+D1. POURQUOI LE FRANÇAIS EST-IL UNE LANGUE DIFFICILE ?
+Le français est réputé difficile pour ses accords (participe passé, adjectifs), ses nombreux temps verbaux, ses homophones (ces/ses/c'est/s'est), et son orthographe historique qui conserve des lettres muettes. Pourtant, sa prononciation est relativement régulière comparée à l'anglais, et sa grammaire logique. Avec de la méthode, tout apprenant progresse rapidement.
+
+D2. QU'EST-CE QU'UN ARGOT ?
+L'argot est un vocabulaire propre à un groupe social, souvent pour se distinguer ou dissimuler. Le verlan, né dans les banlieues parisiennes des années 1980, inverse les syllabes des mots : « femme » devient « meuf », « flic » devient « keuf ». L'argot évolue constamment et traverse les frontières grâce aux chansons et aux séries.
+
+D3. LES GRANDS MOUVEMENTS LITTÉRAIRES FRANÇAIS
+Le classicisme (XVIIe siècle, Racine, Molière) impose la règle des trois unités et la vraisemblance. Les Lumières (XVIIIe, Voltaire, Rousseau) célèbrent la raison. Le romantisme (XIXe, Hugo, Musset) exalte le sentiment et l'individu. Le réalisme (Flaubert, Balzac) décrit la société telle qu'elle est. Le symbolisme (Baudelaire, Mallarmé) cherche la beauté dans le rêve et le symbole. Le XXe siècle voit éclore le surréalisme (Breton) et l'existentialisme (Sartre, Camus).
+
+D4. POURQUOI LIRE ?
+La lecture développe le vocabulaire, l'empathie (en vivant la vie d'autrui) et la concentration. Elle réduit le stress : six minutes de lecture suffisent à ralentir le rythme cardiaque. Elle stimule le cerveau et pourrait réduire le risque de maladies neurodégénératives. Lire régulièrement, même peu, est l'un des meilleurs investissements pour soi-même.
+
+D5. QU'EST-CE QUE LA PHILOSOPHIE ?
+Du grec « amour de la sagesse », la philosophie consiste à questionner ce que nous tenons pour évident : la justice, la vérité, le bonheur, la mort. Socrate enseignait que « la vie non examinée ne vaut pas la peine d'être vécue ». La philosophie ne donne pas de recettes toutes faites ; elle apprend à penser par soi-même, à argumenter et à douter méthodiquement.
+
+D6. COMMENT SE COMPORTER DANS UN MUSÉE ?
+Ne touchez pas aux œuvres. Parlez doucement. Éteignez le flash de votre appareil photo. Ne mangez ni ne buvez dans les salles. Respectez les parcours suggérés. Lire les cartels enrichit la visite. Beaucoup de musées nationaux français sont gratuits le premier dimanche du mois.
+
+D7. QU'EST-CE QUE L'ÉCOLOGIE ?
+L'écologie est la science des relations entre les êtres vivants et leur milieu. Au sens large, c'est aussi un mouvement qui vise à réduire l'empreinte humaine sur la planète : sobriété énergétique, économie circulaire, protection de la biodiversité. L'empreinte écologique mesure la surface nécessaire pour produire ce que nous consommons ; aujourd'hui, l'humanité consomme l'équivalent de 1,75 planète par an.
+
+D8. LES GRANDES FÊTES EN FRANCE
+Le 1er janvier (jour de l'An), le 1er mai (fête du Travail), le 8 mai (victoire de 1945), le 14 juillet (fête nationale, défilé militaire à Paris), le 15 août (Assomption), le 1er novembre (Toussaint), le 11 novembre (armistice de 1918), le 25 décembre (Noël). Pâques (date variable), l'Ascension et la Pentecôte sont aussi fériées.
+
+D9. POURQUOI APPRENDRE À CODER ?
+Programmer, c'est apprendre à décomposer un problème en étapes logiques et à les traduire en instructions précises. Cette compétence développe la pensée algorithmique, utile dans tous les métiers, pas seulement l'informatique. De nombreux langages sont accessibles aux débutants (Python, Scratch), et de nombreuses ressources gratuites existent en ligne.
+
+D10. QU'EST-CE QUE L'EMPATHIE ?
+L'empathie est la capacité de se mettre à la place de l'autre, de comprendre ses émotions sans nécessairement les partager. Elle se distingue de la sympathie (ressentir avec l'autre) et de la compassion (vouloir agir). L'empathie se cultive : écouter sans interrompre, poser des questions ouvertes, suspendre son jugement. C'est une compétence essentielle dans les relations humaines et professionnelles.
+
+================================================================
+CONSEILS DE RÉDACTION
+================================================================
+Un bon texte explicatif pose une question claire, avance pas à pas, donne des exemples concrets et conclut utilement. Relisez toujours à voix haute avant de publier.
+
+FIN DU VOLUME 2 — ARTICLES ET TEXTES EXPLICATIFS
